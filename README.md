@@ -3,9 +3,6 @@
 A full-stack **Tours & Travels Management System** developed in **May 2025** as a team academic/web project using **PHP**, **MySQL**, **HTML5**, **CSS3**, **JavaScript**, and **Bootstrap**.
 
 ## Team Members (2025)
-- **Rushil Prajapati**
-- **Dev Patel**
-- **Sunny Patel**
 
 ## Key Features
 - **Landing & Destination Explorer (`index.php`, `locations.php`)**: Full-bleed video hero banner, core travel services (`Flight`, `Food`, `Travel`, `Hotel`), curated destination showcases (Kashmir, Istanbul, Paris, Bali, Dubai, Geneva, Port Blair, Rome), and tiered tour packages (`Bronze`, `Silver`, `Gold`, `Platinum`).
